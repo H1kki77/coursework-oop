@@ -1,0 +1,108 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36" version="27.0.5">
+  <diagram name="Страница — 1" id="f4RXN4jqlIM8mQXzNLGv">
+    <mxGraphModel dx="2996" dy="2140" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="HBoiH0zKrCdiX_EHIv0q-11" value="IForm1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-50" y="-150" width="410" height="412" as="geometry" />
+        </mxCell>
+        <mxCell id="HBoiH0zKrCdiX_EHIv0q-14" value="&lt;div&gt;- components : IContainer&lt;/div&gt;&lt;div&gt;- dataPointsGrid : DataGridView&lt;/div&gt;&lt;div&gt;- X : DataGridViewTextBoxColumn&lt;/div&gt;&lt;div&gt;- Y : DataGridViewTextBoxColumn&lt;/div&gt;&lt;div&gt;- pointsCountTextBox : NumericUpDown&lt;/div&gt;&lt;div&gt;- methodComboBox : ComboBox&lt;/div&gt;&lt;div&gt;- solveButton : Button&lt;/div&gt;&lt;div&gt;- saveButton : Button&lt;/div&gt;&lt;div&gt;- resultTextBox : TextBox&lt;/div&gt;&lt;div&gt;- complexityLabel : Label&lt;/div&gt;&lt;div&gt;- interpolationChart : Chart&lt;/div&gt;&lt;div&gt;- label1 : Label&lt;/div&gt;&lt;div&gt;- label2 : Label&lt;/div&gt;&lt;div&gt;- label3 : Label&lt;/div&gt;&lt;div&gt;- xValueTextBox : TextBox&lt;/div&gt;&lt;div&gt;- label4 : Label&lt;/div&gt;&lt;div&gt;- label5 : Label&lt;/div&gt;&lt;div&gt;- complexityValueLabel : Label&lt;/div&gt;&lt;div&gt;- label6 : Label&lt;/div&gt;&lt;div&gt;- simplificationLabel : Label&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="HBoiH0zKrCdiX_EHIv0q-11">
+          <mxGeometry y="26" width="410" height="304" as="geometry" />
+        </mxCell>
+        <mxCell id="HBoiH0zKrCdiX_EHIv0q-17" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" vertex="1" parent="HBoiH0zKrCdiX_EHIv0q-11">
+          <mxGeometry y="330" width="410" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="HBoiH0zKrCdiX_EHIv0q-50" value="&lt;p style=&quot;&quot; dir=&quot;auto&quot;&gt;&lt;span style=&quot;white-space-collapse: preserve;&quot;&gt;# Dispose(disposing : bool) : void&lt;br/&gt;- InitializeComponent() : void&lt;/span&gt;&lt;/p&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="HBoiH0zKrCdiX_EHIv0q-11">
+          <mxGeometry y="338" width="410" height="74" as="geometry" />
+        </mxCell>
+        <mxCell id="HBoiH0zKrCdiX_EHIv0q-15" value="Form1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry y="350" width="320" height="330" as="geometry">
+            <mxRectangle x="210" y="330" width="80" height="30" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="HBoiH0zKrCdiX_EHIv0q-49" value="&lt;p style=&quot;&quot; dir=&quot;auto&quot;&gt;&lt;span style=&quot;white-space-collapse: preserve;&quot;&gt;- pointsCountTextBox : NumericUpDown&lt;br/&gt;- dataPointsGrid : DataGridView&lt;br/&gt;- xValueTextBox : TextBox&lt;br/&gt;- methodComboBox : ComboBox&lt;br/&gt;- solveButton : Button&lt;br/&gt;- saveButton : Button&lt;br/&gt;- resultTextBox : TextBox&lt;br/&gt;- simplificationLabel : Label&lt;br/&gt;- complexityLabel : Label&lt;br/&gt;- interpolationChart : Chart&lt;/span&gt;&lt;/p&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="HBoiH0zKrCdiX_EHIv0q-15">
+          <mxGeometry y="26" width="320" height="174" as="geometry" />
+        </mxCell>
+        <mxCell id="HBoiH0zKrCdiX_EHIv0q-18" value="&lt;p style=&quot;&quot; dir=&quot;auto&quot;&gt;&lt;span style=&quot;white-space-collapse: preserve;&quot;&gt;+ Form1()&lt;br/&gt;- ClearResultsAndChart() : void&lt;br/&gt;- SetupDataGrid(rows : int) : void&lt;br/&gt;- SolveButton_Click(sender, e) : void&lt;br/&gt;- SaveButton_Click(sender, e) : void&lt;/span&gt;&lt;/p&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="HBoiH0zKrCdiX_EHIv0q-15">
+          <mxGeometry y="200" width="320" height="122" as="geometry" />
+        </mxCell>
+        <mxCell id="HBoiH0zKrCdiX_EHIv0q-51" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" vertex="1" parent="HBoiH0zKrCdiX_EHIv0q-15">
+          <mxGeometry y="322" width="320" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="HBoiH0zKrCdiX_EHIv0q-19" value="Graph" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-490" y="310" width="380" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="HBoiH0zKrCdiX_EHIv0q-22" value="&lt;p style=&quot;&quot; dir=&quot;auto&quot;&gt;&lt;span style=&quot;white-space-collapse: preserve;&quot;&gt;+ Graph&lt;br/&gt;+ SetupChart(interpolationChart : Chart) : void&lt;br/&gt;+ DrawGraph(interpolationChart : Chart, X : double[], Y : double[], interpX : double, poly : Polynomial) : void&lt;br/&gt;&lt;/span&gt;&lt;/p&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="HBoiH0zKrCdiX_EHIv0q-19">
+          <mxGeometry y="26" width="380" height="84" as="geometry" />
+        </mxCell>
+        <mxCell id="HBoiH0zKrCdiX_EHIv0q-23" value="DataHandler" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="410" y="300" width="470" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="HBoiH0zKrCdiX_EHIv0q-26" value="&lt;p style=&quot;&quot; dir=&quot;auto&quot;&gt;&lt;span style=&quot;white-space-collapse: preserve;&quot;&gt;+ DataHandler&lt;br/&gt;+ TryGetPoints(dataPointsGrid : DataGridView, out X : double[], out Y : double[]) : bool&lt;br/&gt;- ValidateCell(value : object, row : int, name : string, out result : double) : bool&lt;br/&gt;&lt;/span&gt;&lt;/p&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="HBoiH0zKrCdiX_EHIv0q-23">
+          <mxGeometry y="26" width="470" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="HBoiH0zKrCdiX_EHIv0q-27" value="InterpolationCalculator" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="120" y="840" width="380" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="HBoiH0zKrCdiX_EHIv0q-30" value="&lt;p style=&quot;&quot; dir=&quot;auto&quot;&gt;&lt;span style=&quot;white-space-collapse: preserve;&quot;&gt;+ InterpolationCalculator&lt;br/&gt;+ GetLagrangePolynomial(X : double[], Y : double[]) : Polynomial&lt;br/&gt;+ GetAitkenPolynomial(X : double[], Y : double[]) : Polynomial&lt;br/&gt;&lt;/span&gt;&lt;/p&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="HBoiH0zKrCdiX_EHIv0q-27">
+          <mxGeometry y="26" width="380" height="74" as="geometry" />
+        </mxCell>
+        <mxCell id="HBoiH0zKrCdiX_EHIv0q-31" value="Polynomial" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-525" y="730" width="450" height="320" as="geometry" />
+        </mxCell>
+        <mxCell id="HBoiH0zKrCdiX_EHIv0q-32" value="&lt;p style=&quot;&quot; dir=&quot;auto&quot;&gt;&lt;span style=&quot;white-space-collapse: preserve;&quot;&gt;- Coeffs : List&amp;lt;double&amp;gt;&lt;br/&gt;+ Degree : int&lt;/span&gt;&lt;/p&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="HBoiH0zKrCdiX_EHIv0q-31">
+          <mxGeometry y="26" width="450" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="HBoiH0zKrCdiX_EHIv0q-33" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" vertex="1" parent="HBoiH0zKrCdiX_EHIv0q-31">
+          <mxGeometry y="90" width="450" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="HBoiH0zKrCdiX_EHIv0q-34" value="&lt;p style=&quot;&quot; dir=&quot;auto&quot;&gt;&lt;span style=&quot;white-space-collapse: preserve;&quot;&gt;+ Polynomial(constant : double)&lt;br/&gt;+ Polynomial(coeffs : IEnumerable&amp;lt;double&amp;gt;)&lt;br/&gt;+ Evaluate(x : double) : double&lt;br/&gt;+ Add(other : Polynomial) : Polynomial&lt;br/&gt;+ Subtract(other : Polynomial) : Polynomial&lt;br/&gt;+ Multiply(other : Polynomial) : Polynomial&lt;br/&gt;+ MultiplyByConstant(scalar : double) : Polynomial&lt;br/&gt;+ DivideByConstant(scalar : double) : Polynomial&lt;br/&gt;+ ToString() : string&lt;br/&gt;+ static LinearTerm(c : double) : Polynomial&lt;br/&gt;- Normalize() : void&lt;br/&gt;- Combine(other : Polynomial, op : Func&amp;lt;double, double, double&amp;gt;) : Polynomial&lt;/span&gt;&lt;/p&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="HBoiH0zKrCdiX_EHIv0q-31">
+          <mxGeometry y="98" width="450" height="222" as="geometry" />
+        </mxCell>
+        <mxCell id="HBoiH0zKrCdiX_EHIv0q-52" value="" style="endArrow=block;dashed=1;endFill=0;endSize=12;html=1;rounded=0;" edge="1" parent="1" source="HBoiH0zKrCdiX_EHIv0q-15" target="HBoiH0zKrCdiX_EHIv0q-11">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="110" y="700" as="sourcePoint" />
+            <mxPoint x="270" y="700" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="HBoiH0zKrCdiX_EHIv0q-53" value="" style="endArrow=open;endFill=1;endSize=12;html=1;rounded=0;" edge="1" parent="1" source="HBoiH0zKrCdiX_EHIv0q-15" target="HBoiH0zKrCdiX_EHIv0q-19">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="-120" y="620" as="sourcePoint" />
+            <mxPoint x="40" y="620" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="HBoiH0zKrCdiX_EHIv0q-55" value="" style="endArrow=open;endFill=1;endSize=12;html=1;rounded=0;" edge="1" parent="1" source="HBoiH0zKrCdiX_EHIv0q-15" target="HBoiH0zKrCdiX_EHIv0q-23">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="5" y="583" as="sourcePoint" />
+            <mxPoint x="-209" y="700" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="HBoiH0zKrCdiX_EHIv0q-56" value="" style="endArrow=open;endSize=12;dashed=1;html=1;rounded=0;" edge="1" parent="1" source="HBoiH0zKrCdiX_EHIv0q-15" target="HBoiH0zKrCdiX_EHIv0q-31">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="430" y="470" as="sourcePoint" />
+            <mxPoint x="590" y="470" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="HBoiH0zKrCdiX_EHIv0q-61" value="" style="endArrow=open;endSize=12;dashed=1;html=1;rounded=0;" edge="1" parent="1" source="HBoiH0zKrCdiX_EHIv0q-15" target="HBoiH0zKrCdiX_EHIv0q-27">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="-100" y="690" as="sourcePoint" />
+            <mxPoint x="60" y="690" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="HBoiH0zKrCdiX_EHIv0q-62" value="" style="endArrow=open;endSize=12;dashed=1;html=1;rounded=0;" edge="1" parent="1" source="HBoiH0zKrCdiX_EHIv0q-19" target="HBoiH0zKrCdiX_EHIv0q-31">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="30" y="730" as="sourcePoint" />
+            <mxPoint x="190" y="730" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="HBoiH0zKrCdiX_EHIv0q-64" value="" style="endArrow=open;endSize=12;dashed=1;html=1;rounded=0;" edge="1" parent="1" source="HBoiH0zKrCdiX_EHIv0q-27" target="HBoiH0zKrCdiX_EHIv0q-31">
+          <mxGeometry width="160" relative="1" as="geometry">
+            <mxPoint x="130" y="657" as="sourcePoint" />
+            <mxPoint x="-166" y="900" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
